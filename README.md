@@ -10,7 +10,9 @@ An assistant that works through Microsoft 365 for you. It reads new **Outlook** 
 - writes a reply proposing that slot into **Drafts** for a person to check and send,
 - tags the email in Outlook (`AI logged`, `AI check` or `AI skipped`) so you can see what it did.
 
-**What it proves:** a working Graph integration end to end, **run live on a real Microsoft account on 8 November 2026** (Entra ID app registration, MSAL sign-in, Mail, Calendar, Files and the Excel workbook API), with the things that bite in real use handled: throttling, paging, delta queries, large-file uploads, safe re-runs and prompt injection in emails.
+**What it proves:** a working Graph integration end to end, **run live on a real Microsoft account on 8 November 2026** (MSAL sign-in, Mail, Calendar, Files and the Excel workbook API), with the things that bite in real use handled: throttling, paging, delta queries, large-file uploads, safe re-runs and prompt injection in emails.
+
+**Status:** run live on 8 November 2026 on a real personal Microsoft account (Outlook mail and calendar, OneDrive, Excel Online), signed in through Microsoft's own Graph command-line client app, not an app registered for this project (personal accounts can no longer register apps). The test emails were placed in the Inbox through Graph. SharePoint and app-only mode are tested against a fake only (no business tenant).
 
 ![The real Excel Online table after the live run](media/live-excel-online.png)
 
