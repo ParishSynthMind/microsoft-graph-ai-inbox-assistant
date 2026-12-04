@@ -1,4 +1,4 @@
-anthropic>=2.0
+anthropic>=2.0,<3
 msal>=1.30
 requests>=2.31
 openpyxl>=3.1

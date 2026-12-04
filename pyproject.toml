@@ -9,7 +9,7 @@ description = "Claude reads new Outlook mail through Microsoft Graph, logs each 
 requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = [
-  "anthropic>=2.0",
+  "anthropic>=2.0,<3",
   "msal>=1.30",
   "requests>=2.31",
   "openpyxl>=3.1",
